@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LCM & HCF Quiz</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>LCM & HCF Quiz</h1>
+    <p class="tagline">Practice Lowest Common Multiple and Highest Common Factor</p>
+  </header>
+
+  <main id="app" class="container">
+    <section id="config" class="card">
+      <h2>Start</h2>
+      <label class="row">
+        <span>Shuffle questions</span>
+        <input type="checkbox" id="shuffle" checked />
+      </label>
+      <label class="row">
+        <span>Time limit (minutes)</span>
+        <input type="number" id="minutes" min="0" step="1" value="10" />
+      </label>
+      <button id="startBtn" class="btn primary">Start Quiz</button>
+    </section>
+
+    <section id="quiz" class="card hidden" aria-live="polite">
+      <div class="status">
+        <div id="progress">Question 1 / N</div>
+        <div id="timer" aria-label="time remaining">10:00</div>
+      </div>
+      <h2 id="questionText">Question text</h2>
+      <ul id="choices" class="choices"></ul>
+      <div class="actions">
+        <button id="prevBtn" class="btn">Previous</button>
+        <button id="nextBtn" class="btn">Next</button>
+        <button id="submitBtn" class="btn accent">Submit</button>
+      </div>
+    </section>
+
+    <section id="result" class="card hidden">
+      <h2>Result</h2>
+      <p id="scoreText">You scored X/Y</p>
+      <div id="review" class="review"></div>
+      <div class="actions">
+        <button id="restartBtn" class="btn">Restart</button>
+        <button id="downloadBtn" class="btn">Download results (.csv)</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>Made with ❤ — accessible & mobile-friendly</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
